@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CSABAU KOMPLEX KFT. | Prémium Belsőépítészet &amp; Kivitelezés</title>
-  <meta name="description" content="Szobafestés, szárazépítés, burkolás, design akusztikus falpanelek és moduláris R-tile burkolás Szikszón és térségében." />
+  <meta name="description" content="Szobafestés, szárazépítés, burkolás, design akusztikus falpanelek és moduláris PVC padló Szikszón és térségében." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -75,8 +75,10 @@
       font-family: 'Montserrat', sans-serif;
       font-weight: 700;
       font-size: 0.95rem;
+      min-height: 52px;
       padding: 14px 28px;
       border-radius: 50px;
+      box-shadow: 0 10px 24px rgba(0,0,0,.22), 0 2px 6px rgba(0,0,0,.16);
       border: 2px solid transparent;
       cursor: pointer;
       transition: var(--transition);
@@ -247,7 +249,12 @@
       display: flex;
       gap: 16px;
       flex-wrap: wrap;
+      margin: 24px 0;
     }
+    .folyamat { margin: 28px 0 0; padding-left: 22px; color: #d1dce5; line-height: 1.55; }
+    .folyamat li { margin-bottom: 8px; }
+    .folyamat strong { color: #ffffff; }
+    .foto-szabaly { margin-top: 16px; font-weight: 600; color: #f7d59c; }
 
     .hero-card {
       background: #ffffff;
@@ -1057,7 +1064,7 @@
           <span>Projektmenedzser:</span>
           <a href="tel:+36706637608">06 70 663 7608</a>
         </div>
-        <a href="#kalkulator" class="btn btn-accent">Ajánlatkérés</a>
+        <a href="#ajanlat" class="btn btn-accent">Felméréskérés</a>
       </div>
     </div>
   </header>
@@ -1067,12 +1074,19 @@
     <div class="container hero-grid">
       <div>
         <div class="badge">Szakértelem &amp; Garancia</div>
-        <h1>Otthonfelújítás és belsőépítészet megbízható kezekben.</h1>
-        <p>Szobafestés, szárazépítés, burkolás, design akusztikus falpanelek és moduláris R-tile burkolatok kivitelezése Szikszón és térségében.</p>
+        <h1>Nem az árat csökkentjük, hanem a felesleges költséget vesszük ki a munkából.</h1>
+        <p>Teljes lakásfelújítás és fürdőszoba egy kézben: felmérés, írásos ajánlat, ütemezett kivitelezés, garanciakártya. A rossz koordináció, a bontási meglepetés és az utómunka a legdrágább – ezeket vesszük ki előre.</p>
         <div class="hero-actions">
-          <a href="#kalkulator" class="btn btn-accent">Azonnali árajánlat kalkulálása</a>
-          <a href="#referenciak" class="btn btn-outline">Referenciák</a>
+          <a href="#ajanlat" class="btn btn-accent">Kérj felmérést üzenetben</a>
         </div>
+        <h2 style="color:#ffffff; margin-top:8px;">Így dolgozunk</h2>
+        <ol class="folyamat">
+          <li><strong>Helyszíni felmérés</strong> – pontos méretezés, a fotót mi készítjük.</li>
+          <li><strong>Lehetőségek a helyszínen</strong> – konfigurátorral mutatjuk be a változatokat.</li>
+          <li><strong>Írásos választás után ajánlat</strong> – anyagmennyiség és tételes írásos ajánlat.</li>
+          <li><strong>Kivitelezés ütemtervvel</strong> – átadás garanciakártyával.</li>
+        </ol>
+        <p class="foto-szabaly">Fotó alapján árat nem mondunk. Helyszíni felmérés után írásos ajánlat készül.</p>
       </div>
 
       <div class="hero-card">
@@ -1160,8 +1174,8 @@
           <div class="icon-box">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zm0 8.82L4.74 7.2 12 3.56l7.26 3.64L12 10.82zM2 17l10 5 10-5v-3l-10 5-10-5v3zm0-5l10 5 10-5V9l-10 5-10-5v3z"/></svg>
           </div>
-          <h3>Moduláris R-Tile Padlórendszerek</h3>
-          <p>Ipari és lakossági moduláris PVC padlók garázsokba, műhelyekbe és üzlethelyiségekbe, extrém teherbírással.</p>
+          <h3>Moduláris PVC padlórendszer</h3>
+          <p>Moduláris PVC padlórendszer műhelybe, garázsba, üzlethelyiségbe.</p>
         </div>
       </div>
     </div>
@@ -1171,9 +1185,9 @@
   <section id="kalkulator" class="section-padding" style="background-color: var(--bg-alt);">
     <div class="container">
       <div class="text-center">
-        <div class="badge">Azonnali online becslés</div>
-        <h2 class="section-title">Interaktív Kivitelezési Kalkulátor</h2>
-        <p class="section-subtitle">Hivatalos TERC norma (12.800 Ft rezsióradíj) és valós felmérési adatok alapján számított élő árajánlat.</p>
+        <div class="badge">Tájékoztató irányár</div>
+        <h2 class="section-title">Tájékoztató kalkulátor</h2>
+        <p class="section-subtitle">A kalkulátor 5 munkára ad tájékoztató irányárat, nem ajánlat. Teljes felújítás ára helyszíni felmérés után, írásban készül.</p>
       </div>
 
       <div class="ew-calc-card">
@@ -1181,7 +1195,7 @@
         <div class="ew-stepper">
           <div class="ew-step active" id="ew-ind-1"><span>1</span> Szolgáltatás &amp; Méretek</div>
           <div class="ew-step" id="ew-ind-2"><span>2</span> Kapcsolattartási adatok</div>
-          <div class="ew-step" id="ew-ind-3"><span>3</span> Részletes Árajánlat</div>
+          <div class="ew-step" id="ew-ind-3"><span>3</span> Tájékoztató becslés</div>
         </div>
 
         <!-- 1. LÉPÉS: VÁLASZTÁS ÉS CSÚSZKÁK -->
@@ -1204,9 +1218,9 @@
               <strong>Akusztikus panel</strong>
               <span>Fa lamellás design panelek (15.400 Ft/m²)</span>
             </div>
-            <div class="ew-choice-card" data-service="Moduláris R-Tile Burkolat" data-rate="6200">
-              <strong>R-Tile PVC padló</strong>
-              <span>Ipari és garázsburkolás (6.200 Ft/m²)</span>
+            <div class="ew-choice-card" data-service="Moduláris PVC padló" data-rate="6200">
+              <strong>Moduláris PVC padló</strong>
+              <span>Műhelybe, garázsba – tájékoztató irányár, felmérés után írásos ajánlat</span>
             </div>
           </div>
 
@@ -1235,14 +1249,14 @@
           </div>
 
           <div class="ew-btn-row">
-            <button type="button" class="btn btn-accent" id="ew-btn-step1-next">Tovább az ajánlat megtekintéséhez →</button>
+            <button type="button" class="btn btn-accent" id="ew-btn-step1-next">Tovább a tájékoztató becsléshez →</button>
           </div>
         </div>
 
         <!-- 2. LÉPÉS: LEAD GATE -->
         <div class="ew-step-content" id="ew-step-2">
           <div class="ew-gate-box">
-            <h3>Hová küldhetjük a részletes tételes árajánlatot?</h3>
+            <h3>Hová küldhetjük a tájékoztató becslést?</h3>
             <p>Kérjük adja meg nevét és elérhetőségét az azonnali kalkuláció megnyitásához és a felmérési egyeztetéshez.</p>
             <div class="ew-gate-inputs">
               <input type="text" id="ew-lead-name" placeholder="Teljes név *" required />
@@ -1253,7 +1267,7 @@
             <p class="ew-gate-privacy">Az adatok megadásával hozzájárul, hogy a Csabau Komplex Kft. felvegye Önnel a kapcsolatot a kalkulációval kapcsolatban.</p>
             <div class="ew-btn-row">
               <button type="button" class="btn btn-outline" id="ew-btn-step2-back" style="color:var(--primary); border-color:var(--border);">← Vissza a paraméterekhez</button>
-              <button type="button" class="btn btn-accent" id="ew-btn-step2-next">Árajánlat megnyitása &amp; Elküldés</button>
+              <button type="button" class="btn btn-accent" id="ew-btn-step2-next">Tájékoztató becslés megnyitása</button>
             </div>
           </div>
         </div>
@@ -1261,7 +1275,7 @@
         <!-- 3. LÉPÉS: EREDMÉNY ÉS ÖSSZEGZÉS -->
         <div class="ew-step-content" id="ew-step-3">
           <div class="ew-result-box">
-            <div class="ew-result-status">✓ Előzetes ajánlat sikeresen legenerálva!</div>
+            <div class="ew-result-status">✓ Tájékoztató becslés elkészült – ez nem ajánlat.</div>
             <h3 style="font-size: 1.45rem; color: var(--primary); margin-bottom: 6px;">Kivitelezési Költségbecslés</h3>
             <p style="color: var(--text-muted); font-size: 0.88rem;">Az Ön által megadott felmérés alapján összeállított kalkuláció:</p>
 
@@ -1293,7 +1307,7 @@
             </div>
 
             <p class="ew-disclaimer-note">
-              *A fenti összeg hivatalos TERC norma (12.800 Ft rezsióradíj) és a megadott méretek alapján számított irányár. A végleges, garanciális ajánlatot a helyszíni felmérést követően rögzítjük.
+              *A fenti összeg tájékoztató irányár a megadott méretek alapján, nem ajánlat. Fotó alapján árat nem mondunk: a végleges, tételes írásos ajánlat helyszíni felmérés után készül.
             </p>
 
             <div class="ew-btn-row-final">
@@ -1581,14 +1595,34 @@
       </div>
     </div>
   </section>
+  <!-- Kérdőív: szolgáltatásválasztás, végén felméréskérés -->
+  <section class="section-padding">
+    <div class="container" style="max-width:760px;">
+      <h2 class="section-title">Nem tudod, hol kezdd?</h2>
+      <p class="section-subtitle">Válaszolj erre a néhány kérdésre üzenetben:</p>
+      <ol style="line-height:1.7; padding-left:22px;">
+        <li>Melyik helyiségről van szó? (fürdőszoba / konyha / teljes lakás / homlokzat / egyéb)</li>
+        <li>Mekkora a terület, hány szoba érintett?</li>
+        <li>Mi zavar legjobban most? (állapot / beázás / elavult burkolat / kevés hely)</li>
+        <li>Bontás vállalható, vagy bontás nélküli megoldást keresel?</li>
+        <li>Mikor kell kész lennie?</li>
+        <li>Az anyagot te adod, vagy mi szerezzük be?</li>
+        <li>Mi a költségkeret sávja? (Pontos ár felmérés után, írásban készül.)</li>
+        <li>Ki dönt, és mikor tudunk helyszíni felmérést egyeztetni?</li>
+      </ol>
+      <p>Válaszaid alapján felmérést javaslunk. Fotó alapján árat nem mondunk.</p>
+      <div style="margin:24px 0;"><a href="#ajanlat" class="btn btn-accent">Kérj felmérést üzenetben</a></div>
+    </div>
+  </section>
+
   <!-- Hagyományos Kapcsolatfelvétel & Üzenetküldés -->
   <section id="ajanlat" class="section-padding" style="background-color: #ffffff;">
     <div class="container">
       <div class="contact-grid">
         <div class="contact-info-panel">
           <div>
-            <h3>Kérjen ajánlatot!</h3>
-            <p>Hívjon minket, vagy írjon üzenetet egyedi árajánlatért és ingyenes felmérésért.</p>
+            <h3>Kérjen felmérést!</h3>
+            <p>Hívjon minket, vagy írjon üzenetet helyszíni felmérésért. Írásos ajánlat a felmérés után készül.</p>
 
             <!-- Csoma Csaba -->
             <div class="contact-lead-card">
@@ -1648,7 +1682,7 @@
                 <option value="szarazepites">Szárazépítés / Gipszkartonozás</option>
                 <option value="burkolas">Hideg- és melegburkolás</option>
                 <option value="falpanel">Design akusztikus falpanelek</option>
-                <option value="rtile">Moduláris R-tile burkolás</option>
+                <option value="rtile">Moduláris PVC padló</option>
                 <option value="komplex">Komplett belsőépítészeti felújítás</option>
               </select>
             </div>
@@ -1656,7 +1690,7 @@
               <label for="message">Rövid leírás</label>
               <textarea id="message" name="message" class="form-control" placeholder="Hány négyzetméter, mikorra tervezi..."></textarea>
             </div>
-            <button type="submit" class="btn btn-accent" style="width: 100%;">Ajánlatkérés elküldése</button>
+            <button type="submit" class="btn btn-accent" style="width: 100%;">Felméréskérés elküldése</button>
           </form>
         </div>
       </div>
@@ -1695,7 +1729,7 @@
             <li>Szárazépítés és gipszkarton</li>
             <li>Hideg- és melegburkolás</li>
             <li>Akusztikus falpanelek</li>
-            <li>Moduláris R-Tile padló</li>
+            <li>Moduláris PVC padlórendszer</li>
             <li><a href="/generalkivitelezo-vagy-kulon-szakik/" style="color:var(--accent); font-weight:700;">Generálkivitelező vs. Külön szakik</a></li>
             <li><a href="/lakasfelujitas-menete-es-rejtett-koltsegek/" style="color:var(--accent); font-weight:700;">Lakásfelújítás menete és rejtett költségei</a></li>
             <li><a href="/furdoszoba-felujitas-vizszigeteles-burkolas/" style="color:var(--accent); font-weight:700;">Fürdőszoba felújítás &amp; burkolás</a></li>
@@ -1727,7 +1761,7 @@
       <span>📞 06 70 663 7608</span>
     </a>
     <a href="#kalkulator" style="flex: 1; background: #1c4568; color: #ffffff; text-decoration: none; padding: 11px 8px; text-align: center; font-weight: bold; font-size: 13px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center;">
-      <span>Ajánlatkérés →</span>
+      <span>Felméréskérés →</span>
     </a>
   </div>
 
